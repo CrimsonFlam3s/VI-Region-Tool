@@ -20,8 +20,7 @@ $Latin1 = [Text.Encoding]::GetEncoding(28591)   # 1 byte <-> 1 char, keeps bytes
 
 $Known = @(
     @{ Id = 'PPSA01547'; Note = 'ID seen on the stock-console saves; EP1004 store pages (CA, GB, RO, CZ, TH...)' },
-    @{ Id = 'PPSA38500'; Note = 'ID on the NZ / AU store pages; the jailbroken PS5 game' },
-    @{ Id = 'PPSA29660'; Note = 'reported in the March 2026 database leak; region not confirmed' }
+    @{ Id = 'PPSA38500'; Note = 'ID on the NZ / AU store pages; the jailbroken PS5 game' }
 )
 
 function Select-TitleId {
