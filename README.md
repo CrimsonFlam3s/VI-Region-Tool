@@ -14,4 +14,4 @@ fix_title_id.ps1
 
 4-Type y and press Enter. (A backup is made automatically.)
 
-5-Import the folders into your PS5 like normal using Garlic Save Mg
+5-Import the folders into your PS5 like normal using Garlic Save Mgr
